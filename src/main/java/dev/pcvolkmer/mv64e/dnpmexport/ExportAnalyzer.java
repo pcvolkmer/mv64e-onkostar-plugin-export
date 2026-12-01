@@ -58,7 +58,7 @@ public class ExportAnalyzer implements IProcedureAnalyzer {
 
   @Override
   public String getVersion() {
-    return "0.10.4"; // x-release-please-version
+    return "0.11.0"; // x-release-please-version
   }
 
   @Override

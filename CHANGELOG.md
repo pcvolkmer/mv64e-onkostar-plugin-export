@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.11.0](https://github.com/pcvolkmer/mv64e-onkostar-plugin-export/compare/v0.10.4...v0.11.0) (2026-12-01)
+
+
+### Miscellaneous Chores
+
+* update extraction lib to version 0.11.0 ([a64ffd4](https://github.com/pcvolkmer/mv64e-onkostar-plugin-export/commit/a64ffd4a8e10267687cdea60db9c4cebdae5ce56))
+
 ## [0.10.4](https://github.com/pcvolkmer/mv64e-onkostar-plugin-export/compare/v0.10.3...v0.10.4) (2026-11-26)
 
 
